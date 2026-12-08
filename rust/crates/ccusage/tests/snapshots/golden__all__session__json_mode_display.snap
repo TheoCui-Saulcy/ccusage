@@ -1438,6 +1438,107 @@ exit: 0
       "totalTokens": 2950
     },
     {
+      "agent": "atomcode",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 0,
+      "inputTokens": 600,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 600,
+          "modelName": "unknown",
+          "outputTokens": 60
+        }
+      ],
+      "modelsUsed": [
+        "unknown"
+      ],
+      "outputTokens": 60,
+      "period": "1766872000000-1005",
+      "totalCost": 0,
+      "totalTokens": 660
+    },
+    {
+      "agent": "atomcode",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 4000,
+      "inputTokens": 1900,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 4000,
+          "cost": 0.0,
+          "inputTokens": 1000,
+          "modelName": "claude-sonnet-4-20250514",
+          "outputTokens": 300
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 900,
+          "modelName": "deepseek-v4-pro",
+          "outputTokens": 120
+        }
+      ],
+      "modelsUsed": [
+        "claude-sonnet-4-20250514",
+        "deepseek-v4-pro"
+      ],
+      "outputTokens": 420,
+      "period": "1767193000000-1001",
+      "totalCost": 0,
+      "totalTokens": 6320
+    },
+    {
+      "agent": "atomcode",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 1500,
+      "inputTokens": 4400,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1500,
+          "cost": 0.0,
+          "inputTokens": 4400,
+          "modelName": "unknown",
+          "outputTokens": 740
+        }
+      ],
+      "modelsUsed": [
+        "unknown"
+      ],
+      "outputTokens": 740,
+      "period": "1767224900000-1002",
+      "totalCost": 0,
+      "totalTokens": 6640
+    },
+    {
+      "agent": "atomcode",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 0,
+      "inputTokens": 300,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "modelName": "atomcode-mystery-1",
+          "outputTokens": 70
+        }
+      ],
+      "modelsUsed": [
+        "atomcode-mystery-1"
+      ],
+      "outputTokens": 70,
+      "period": "1767347000000-1003",
+      "totalCost": 0,
+      "totalTokens": 370
+    },
+    {
       "agent": "codex",
       "cacheCreationTokens": 0,
       "cacheReadTokens": 0,
@@ -5509,11 +5610,11 @@ exit: 0
   ],
   "totals": {
     "cacheCreationTokens": 17865,
-    "cacheReadTokens": 1309200,
-    "inputTokens": 1261732,
-    "outputTokens": 54394,
+    "cacheReadTokens": 1314700,
+    "inputTokens": 1268932,
+    "outputTokens": 55684,
     "totalCost": 24.1233,
-    "totalTokens": 2652685
+    "totalTokens": 2666675
   }
 }
 

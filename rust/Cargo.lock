@@ -143,6 +143,7 @@ version = "0.0.0"
 dependencies = [
  "ccusage-adapter-amp",
  "ccusage-adapter-antigravity",
+ "ccusage-adapter-atomcode",
  "ccusage-adapter-claude",
  "ccusage-adapter-cline",
  "ccusage-adapter-codebuff",
@@ -194,6 +195,19 @@ dependencies = [
  "jiff",
  "serde_json",
  "sqlite",
+]
+
+[[package]]
+name = "ccusage-adapter-atomcode"
+version = "0.0.0"
+dependencies = [
+ "ccusage-adapter-common",
+ "ccusage-core",
+ "ccusage-test-support",
+ "insta",
+ "jiff",
+ "serde",
+ "serde_json",
 ]
 
 [[package]]

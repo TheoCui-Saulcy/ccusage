@@ -88,11 +88,12 @@ exit: 0
       "agent": "all",
       "cacheCreationTokens": 130,
       "cacheReadTokens": 650,
-      "inputTokens": 3071,
+      "inputTokens": 4471,
       "metadata": {
         "agents": [
           "amp",
           "antigravity",
+          "atomcode",
           "claude",
           "cline",
           "codebuff",
@@ -186,10 +187,10 @@ exit: 0
           "cacheCreationTokens": 0,
           "cacheReadTokens": 0,
           "cost": 0.0,
-          "inputTokens": 500,
+          "inputTokens": 1900,
           "missingPricing": true,
           "modelName": "unknown",
-          "outputTokens": 81
+          "outputTokens": 231
         },
         {
           "cacheCreationTokens": 0,
@@ -213,10 +214,10 @@ exit: 0
         "kimi-k2-thinking",
         "unknown"
       ],
-      "outputTokens": 1218,
+      "outputTokens": 1368,
       "period": "2025-12-28",
       "totalCost": 0.4536875,
-      "totalTokens": 5099
+      "totalTokens": 6649
     },
     {
       "agent": "all",
@@ -454,11 +455,12 @@ exit: 0
     {
       "agent": "all",
       "cacheCreationTokens": 160,
-      "cacheReadTokens": 27613,
-      "inputTokens": 39575,
+      "cacheReadTokens": 31613,
+      "inputTokens": 40575,
       "metadata": {
         "agents": [
           "antigravity",
+          "atomcode",
           "claude",
           "cline",
           "codex",
@@ -504,12 +506,12 @@ exit: 0
         },
         {
           "cacheCreationTokens": 100,
-          "cacheReadTokens": 3000,
-          "cost": 0.03606,
-          "inputTokens": 1020,
+          "cacheReadTokens": 7000,
+          "cost": 0.04476,
+          "inputTokens": 2020,
           "missingPricing": true,
           "modelName": "claude-sonnet-4-20250514",
-          "outputTokens": 480,
+          "outputTokens": 780,
           "storedCost": 0.03
         },
         {
@@ -675,20 +677,21 @@ exit: 0
         "qwen3-coder-plus",
         "unknown"
       ],
-      "outputTokens": 5935,
+      "outputTokens": 6235,
       "period": "2025-12-31",
-      "totalCost": 0.48818771000000005,
-      "totalTokens": 73493
+      "totalCost": 0.49688771000000004,
+      "totalTokens": 78793
     },
     {
       "agent": "all",
       "cacheCreationTokens": 8841,
-      "cacheReadTokens": 655814,
-      "inputTokens": 1052358,
+      "cacheReadTokens": 657314,
+      "inputTokens": 1056858,
       "metadata": {
         "agents": [
           "amp",
           "antigravity",
+          "atomcode",
           "claude",
           "cline",
           "codebuff",
@@ -791,12 +794,12 @@ exit: 0
         },
         {
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 0,
+          "cacheReadTokens": 1500,
           "cost": 0.31999999999999995,
-          "inputTokens": 435,
+          "inputTokens": 4035,
           "missingPricing": true,
           "modelName": "unknown",
-          "outputTokens": 65,
+          "outputTokens": 715,
           "storedCost": 0.31999999999999995
         },
         {
@@ -980,6 +983,14 @@ exit: 0
           "storedCost": 0.003
         },
         {
+          "cacheCreationTokens": 1200,
+          "cacheReadTokens": 24000,
+          "cost": 0.0029667,
+          "inputTokens": 3700,
+          "modelName": "deepseek-v4-pro",
+          "outputTokens": 860
+        },
+        {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 2000,
           "cost": 0.002855,
@@ -994,14 +1005,6 @@ exit: 0
           "inputTokens": 1500,
           "modelName": "kimi-k2-thinking",
           "outputTokens": 350
-        },
-        {
-          "cacheCreationTokens": 1200,
-          "cacheReadTokens": 24000,
-          "cost": 0.0024708,
-          "inputTokens": 2800,
-          "modelName": "deepseek-v4-pro",
-          "outputTokens": 740
         },
         {
           "cacheCreationTokens": 0,
@@ -1338,20 +1341,21 @@ exit: 0
         "unknown",
         "zcode-mystery-1"
       ],
-      "outputTokens": 29163,
+      "outputTokens": 29933,
       "period": "2026-01-01",
-      "totalCost": 15.002153165,
-      "totalTokens": 1751943
+      "totalCost": 15.002649065,
+      "totalTokens": 1758713
     },
     {
       "agent": "all",
       "cacheCreationTokens": 1650,
       "cacheReadTokens": 527880,
-      "inputTokens": 127338,
+      "inputTokens": 127638,
       "metadata": {
         "agents": [
           "amp",
           "antigravity",
+          "atomcode",
           "claude",
           "cline",
           "codebuff",
@@ -1631,6 +1635,15 @@ exit: 0
           "outputTokens": 15
         },
         {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "missingPricing": true,
+          "modelName": "atomcode-mystery-1",
+          "outputTokens": 70
+        },
+        {
           "cacheCreationTokens": 50,
           "cacheReadTokens": 6000,
           "cost": 0.0,
@@ -1677,6 +1690,7 @@ exit: 0
         "amp-mystery-1",
         "anthropic/claude-sonnet-4",
         "anthropic/claude-sonnet-4.5",
+        "atomcode-mystery-1",
         "claude-haiku-4-5-20251001",
         "claude-haiku-4.5",
         "claude-opus-4-20250514",
@@ -1703,10 +1717,10 @@ exit: 0
         "openai/gpt-5",
         "unknown"
       ],
-      "outputTokens": 9228,
+      "outputTokens": 9298,
       "period": "2026-01-02",
       "totalCost": 3.20982595,
-      "totalTokens": 669133
+      "totalTokens": 669503
     },
     {
       "agent": "all",
@@ -1778,11 +1792,11 @@ exit: 0
   ],
   "totals": {
     "cacheCreationTokens": 17765,
-    "cacheReadTokens": 1308300,
-    "inputTokens": 1262107,
-    "outputTokens": 54392,
-    "totalCost": 27.990890625,
-    "totalTokens": 2652038,
+    "cacheReadTokens": 1313800,
+    "inputTokens": 1269307,
+    "outputTokens": 55682,
+    "totalCost": 28.000086525,
+    "totalTokens": 2666028,
     "unpricedModels": [
       "GLM-5.3",
       "[openclaw] openclaw-mystery-1",
@@ -1792,6 +1806,7 @@ exit: 0
       "amp-mystery-1",
       "antigravity-model-77",
       "antigravity-mystery-1",
+      "atomcode-mystery-1",
       "claude-sonnet-4-20250514",
       "cline-mystery-1",
       "codebuff-mystery-1",

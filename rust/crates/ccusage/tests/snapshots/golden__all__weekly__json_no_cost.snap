@@ -7,10 +7,10 @@ exit: 0
 {
   "totals": {
     "cacheCreationTokens": 17765,
-    "cacheReadTokens": 1308300,
-    "inputTokens": 1262107,
-    "outputTokens": 54392,
-    "totalTokens": 2652038,
+    "cacheReadTokens": 1313800,
+    "inputTokens": 1269307,
+    "outputTokens": 55682,
+    "totalTokens": 2666028,
     "unpricedModels": [
       "GLM-5.3",
       "[openclaw] openclaw-mystery-1",
@@ -20,6 +20,7 @@ exit: 0
       "amp-mystery-1",
       "antigravity-model-77",
       "antigravity-mystery-1",
+      "atomcode-mystery-1",
       "claude-sonnet-4-20250514",
       "cline-mystery-1",
       "codebuff-mystery-1",
@@ -74,11 +75,12 @@ exit: 0
       "agent": "all",
       "cacheCreationTokens": 1264,
       "cacheReadTokens": 1093,
-      "inputTokens": 8483,
+      "inputTokens": 9883,
       "metadata": {
         "agents": [
           "amp",
           "antigravity",
+          "atomcode",
           "claude",
           "cline",
           "codebuff",
@@ -175,10 +177,10 @@ exit: 0
         {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 0,
-          "inputTokens": 500,
+          "inputTokens": 1900,
           "missingPricing": true,
           "modelName": "unknown",
-          "outputTokens": 81
+          "outputTokens": 231
         },
         {
           "cacheCreationTokens": 0,
@@ -212,19 +214,20 @@ exit: 0
         "kimi-k2-thinking",
         "unknown"
       ],
-      "outputTokens": 1760,
+      "outputTokens": 1910,
       "period": "2025-12-22",
-      "totalTokens": 12630
+      "totalTokens": 14180
     },
     {
       "agent": "all",
       "cacheCreationTokens": 16501,
-      "cacheReadTokens": 1305207,
-      "inputTokens": 1252613,
+      "cacheReadTokens": 1310707,
+      "inputTokens": 1258413,
       "metadata": {
         "agents": [
           "amp",
           "antigravity",
+          "atomcode",
           "claude",
           "cline",
           "codebuff",
@@ -263,11 +266,11 @@ exit: 0
         {
           "cacheCreation1hTokens": 1000,
           "cacheCreationTokens": 6440,
-          "cacheReadTokens": 106720,
-          "inputTokens": 30748,
+          "cacheReadTokens": 110720,
+          "inputTokens": 31748,
           "missingPricing": true,
           "modelName": "claude-sonnet-4-20250514",
-          "outputTokens": 8677
+          "outputTokens": 8977
         },
         {
           "cacheCreation1hTokens": 400,
@@ -375,11 +378,11 @@ exit: 0
         },
         {
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 0,
-          "inputTokens": 578,
+          "cacheReadTokens": 1500,
+          "inputTokens": 4178,
           "missingPricing": true,
           "modelName": "unknown",
-          "outputTokens": 110
+          "outputTokens": 760
         },
         {
           "cacheCreationTokens": 0,
@@ -553,9 +556,9 @@ exit: 0
         {
           "cacheCreationTokens": 1500,
           "cacheReadTokens": 32000,
-          "inputTokens": 5350,
+          "inputTokens": 6250,
           "modelName": "deepseek-v4-pro",
-          "outputTokens": 1193
+          "outputTokens": 1313
         },
         {
           "cacheCreationTokens": 50,
@@ -727,6 +730,14 @@ exit: 0
           "missingPricing": true,
           "modelName": "model_placeholder_m499",
           "outputTokens": 15
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "inputTokens": 300,
+          "missingPricing": true,
+          "modelName": "atomcode-mystery-1",
+          "outputTokens": 70
         },
         {
           "cacheCreationTokens": 0,
@@ -904,6 +915,7 @@ exit: 0
         "anthropic/claude-sonnet-4",
         "anthropic/claude-sonnet-4.5",
         "antigravity-mystery-1",
+        "atomcode-mystery-1",
         "claude-haiku-4-5-20251001",
         "claude-haiku-4.5",
         "claude-opus-4-20250514",
@@ -965,9 +977,9 @@ exit: 0
         "unknown",
         "zcode-mystery-1"
       ],
-      "outputTokens": 52125,
+      "outputTokens": 53265,
       "period": "2025-12-29",
-      "totalTokens": 2635890
+      "totalTokens": 2648330
     },
     {
       "agent": "all",

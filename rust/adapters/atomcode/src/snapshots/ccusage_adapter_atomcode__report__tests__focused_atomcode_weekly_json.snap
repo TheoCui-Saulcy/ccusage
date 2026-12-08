@@ -1,0 +1,53 @@
+---
+source: adapters/atomcode/src/report.rs
+expression: "ccusage_adapter_common::source::EntrySource::report_json(&crate::SOURCE,\n&rows, kind)"
+---
+{
+  "totals": {
+    "cacheCreationTokens": 0,
+    "cacheReadTokens": 1300,
+    "inputTokens": 2900,
+    "outputTokens": 600,
+    "totalCost": 0.0,
+    "totalTokens": 4800,
+    "unpricedModels": [
+      "glm5.3-flash-pro",
+      "unknown"
+    ]
+  },
+  "weekly": [
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 1300,
+      "inputTokens": 2900,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 500,
+          "cost": 0.0,
+          "inputTokens": 2500,
+          "missingPricing": true,
+          "modelName": "unknown",
+          "outputTokens": 300
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 800,
+          "cost": 0.0,
+          "inputTokens": 400,
+          "missingPricing": true,
+          "modelName": "glm5.3-flash-pro",
+          "outputTokens": 300
+        }
+      ],
+      "modelsUsed": [
+        "unknown",
+        "glm5.3-flash-pro"
+      ],
+      "outputTokens": 600,
+      "totalCost": 0.0,
+      "totalTokens": 4800,
+      "week": "2026-07-20"
+    }
+  ]
+}

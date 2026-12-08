@@ -1,0 +1,10 @@
+{"header":{"context":"=== SESSION CONTEXT ===\n\nWorking directory: /home/u/proj","created_at":1785015039278,"cwd":"/home/u/proj","id":"sid-journal","inherited":0,"version":15}}
+{"at":1785015040000,"event":{"kind":"turn_start","turn":1},"seq":1}
+{"at":1785015040001,"event":{"kind":"user_message","text":"hello","turn":1},"seq":2}
+{"at":1785015040002,"event":{"kind":"step_start","step":1,"turn":1},"seq":3}
+{"at":1785015040003,"event":{"kind":"request_header","model":"glm5.3-flash-pro","reason":"series","round":1,"turn":1},"seq":4}
+{"at":1785015041000,"event":{"kind":"usage","round":1,"turn":1,"usage":{"cached":800,"completion":300,"prompt":1200}},"seq":5}
+{"at":1785015042000,"event":{"kind":"assistant_message","meta":{"ctx_window":0,"elapsed_ms":1000,"finish_reason":"stop","provider_model":null,"reasoning_elapsed_ms":0,"request_id":1,"round":1,"session_id":"sid-journal","tokens":{"cached":800,"completion":300,"prompt":1200},"turn_id":1,"used_tokens":1200,"utilization":0.0},"round":1,"text":"hi","turn":1},"seq":6}
+{"at":1785015043000,"event":{"kind":"step_end","step":1,"tool_calls":0,"turn":1},"seq":7}
+{"at":1785015044000,"event":{"kind":"titled","title":"hello","turn":1,"user_set":false},"seq":8}
+{"at":1785015045000,"event":{"kind":"turn_end","turn":1},"seq":9}

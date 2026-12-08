@@ -37,12 +37,13 @@ exit: 0
     {
       "agent": "all",
       "cacheCreationTokens": 13225,
-      "cacheReadTokens": 295292,
-      "inputTokens": 128543,
+      "cacheReadTokens": 300792,
+      "inputTokens": 135343,
       "metadata": {
         "agents": [
           "amp",
           "antigravity",
+          "atomcode",
           "claude",
           "cline",
           "codebuff",
@@ -90,11 +91,11 @@ exit: 0
         },
         {
           "cacheCreationTokens": 4200,
-          "cacheReadTokens": 65960,
+          "cacheReadTokens": 69960,
           "cost": 2.9699999999999998,
-          "inputTokens": 21261,
+          "inputTokens": 22261,
           "modelName": "claude-sonnet-4-20250514",
-          "outputTokens": 6255
+          "outputTokens": 6555
         },
         {
           "cacheCreationTokens": 200,
@@ -155,11 +156,11 @@ exit: 0
         },
         {
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 0,
+          "cacheReadTokens": 1500,
           "cost": 0.15000000000000002,
-          "inputTokens": 573,
+          "inputTokens": 5473,
           "modelName": "unknown",
-          "outputTokens": 96
+          "outputTokens": 846
         },
         {
           "cacheCreationTokens": 0,
@@ -240,6 +241,14 @@ exit: 0
           "inputTokens": 940,
           "modelName": "gemini-3.5-flash-high",
           "outputTokens": 120
+        },
+        {
+          "cacheCreationTokens": 1200,
+          "cacheReadTokens": 32000,
+          "cost": 0.0,
+          "inputTokens": 4950,
+          "modelName": "deepseek-v4-pro",
+          "outputTokens": 1163
         },
         {
           "cacheCreationTokens": 0,
@@ -344,14 +353,6 @@ exit: 0
           "inputTokens": 180,
           "modelName": "anthropic/claude-sonnet-4.5",
           "outputTokens": 60
-        },
-        {
-          "cacheCreationTokens": 1200,
-          "cacheReadTokens": 32000,
-          "cost": 0.0,
-          "inputTokens": 4050,
-          "modelName": "deepseek-v4-pro",
-          "outputTokens": 1043
         },
         {
           "cacheCreationTokens": 0,
@@ -548,20 +549,21 @@ exit: 0
         "qwen3-coder-plus",
         "unknown"
       ],
-      "outputTokens": 30014,
+      "outputTokens": 31184,
       "period": "2025-12",
       "totalCost": 20.392299999999995,
-      "totalTokens": 469737
+      "totalTokens": 483207
     },
     {
       "agent": "all",
       "cacheCreationTokens": 4540,
       "cacheReadTokens": 1011008,
-      "inputTokens": 1131553,
+      "inputTokens": 1131953,
       "metadata": {
         "agents": [
           "amp",
           "antigravity",
+          "atomcode",
           "claude",
           "cline",
           "codebuff",
@@ -644,9 +646,9 @@ exit: 0
           "cacheCreationTokens": 0,
           "cacheReadTokens": 0,
           "cost": 0.37,
-          "inputTokens": 505,
+          "inputTokens": 605,
           "modelName": "unknown",
-          "outputTokens": 95
+          "outputTokens": 145
         },
         {
           "cacheCreationTokens": 50,
@@ -727,6 +729,14 @@ exit: 0
           "inputTokens": 60,
           "modelName": "model_placeholder_m499",
           "outputTokens": 15
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "modelName": "atomcode-mystery-1",
+          "outputTokens": 70
         },
         {
           "cacheCreationTokens": 0,
@@ -1154,6 +1164,7 @@ exit: 0
         "anthropic/claude-sonnet-4",
         "anthropic/claude-sonnet-4.5",
         "antigravity-mystery-1",
+        "atomcode-mystery-1",
         "claude-haiku-4-5-20251001",
         "claude-haiku-4.5",
         "claude-opus-4-20250514",
@@ -1204,10 +1215,10 @@ exit: 0
         "unknown",
         "zcode-mystery-1"
       ],
-      "outputTokens": 23771,
+      "outputTokens": 23891,
       "period": "2026-01",
       "totalCost": 2.9509999999999996,
-      "totalTokens": 2177683
+      "totalTokens": 2178203
     },
     {
       "agent": "all",
@@ -1240,11 +1251,11 @@ exit: 0
   ],
   "totals": {
     "cacheCreationTokens": 17765,
-    "cacheReadTokens": 1308300,
-    "inputTokens": 1261107,
-    "outputTokens": 54292,
+    "cacheReadTokens": 1313800,
+    "inputTokens": 1268307,
+    "outputTokens": 55582,
     "totalCost": 23.343299999999996,
-    "totalTokens": 2650938
+    "totalTokens": 2664928
   }
 }
 

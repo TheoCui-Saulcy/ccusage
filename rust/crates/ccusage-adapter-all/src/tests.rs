@@ -196,6 +196,7 @@ fn isolated_agents_env(
         "ANTIGRAVITY_DATA_DIR",
         "CLINE_DATA_DIR",
         "DSH_HOME",
+        "ATOMCODE_HOME",
         "APPDATA",
         "COPILOT_HOME",
         "LOG_LEVEL",

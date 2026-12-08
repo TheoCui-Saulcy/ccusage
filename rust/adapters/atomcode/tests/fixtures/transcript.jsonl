@@ -1,0 +1,2 @@
+{"v":1,"started_at":1785015030000,"ts":1785015036448,"iso":"2026-07-25T14:30:36.448+00:00","session_id":"sid-transcript","turn_id":1,"undone":false,"user":"hi","assistant":"hello","reasoning":"","tools":[],"usage":{"prompt":1000,"completion":200,"cached":500}}
+{"v":1,"started_at":1785015050000,"ts":1785015056448,"iso":"2026-07-25T14:34:16.448+00:00","session_id":"sid-transcript","turn_id":2,"undone":false,"user":"again","assistant":"ok","reasoning":"","tools":[],"usage":{"prompt":2000,"completion":100,"cached":0}}

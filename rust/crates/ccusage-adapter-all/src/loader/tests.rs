@@ -314,6 +314,7 @@ fn isolated_source_environment_with_pi_agent_dir(
     fixture.create_dir_all("pi/sessions");
     fixture.create_dir_all("empty-xdg-config");
     fixture.create_dir_all("empty-xdg-data");
+    fixture.create_dir_all("empty-atomcode");
     Environment::with_vars([
         ("HOME", Some(fixture.root().as_os_str().to_os_string())),
         (
@@ -353,6 +354,10 @@ fn isolated_source_environment_with_pi_agent_dir(
         ("ANTIGRAVITY_DATA_DIR", None),
         ("CLINE_DATA_DIR", None),
         ("DSH_HOME", None),
+        (
+            "ATOMCODE_HOME",
+            Some(fixture.path("empty-atomcode").into_os_string()),
+        ),
         ("APPDATA", None),
         (
             "XDG_CONFIG_HOME",

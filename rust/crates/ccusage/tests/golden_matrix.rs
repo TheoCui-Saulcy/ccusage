@@ -121,6 +121,7 @@ agent_matrix! {
     zcode => golden::zcode::extra_cases,
     cline => golden::no_extras,
     dsh => golden::dsh::extra_cases,
+    atomcode => golden::no_extras,
 }
 
 #[test]

@@ -17,6 +17,7 @@ use ccusage_core::{
 mod adapter {
     pub(crate) use ccusage_adapter_amp as amp;
     pub(crate) use ccusage_adapter_antigravity as antigravity;
+    pub(crate) use ccusage_adapter_atomcode as atomcode;
     pub(crate) use ccusage_adapter_claude as claude;
     pub(crate) use ccusage_adapter_cline as cline;
     pub(crate) use ccusage_adapter_codebuff as codebuff;
@@ -72,6 +73,7 @@ fn report_runner(agent: StandardAgent) -> fn(AgentCommandArgs) -> Result<()> {
         StandardAgent::ZCode => adapter::zcode::run,
         StandardAgent::Cline => adapter::cline::run,
         StandardAgent::Dsh => adapter::dsh::run,
+        StandardAgent::Atomcode => adapter::atomcode::run,
         StandardAgent::OpenCode => run_opencode,
     }
 }

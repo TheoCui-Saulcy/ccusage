@@ -37,12 +37,13 @@ exit: 0
     {
       "agent": "all",
       "cacheCreationTokens": 7274,
-      "cacheReadTokens": 120106,
-      "inputTokens": 80000,
+      "cacheReadTokens": 124106,
+      "inputTokens": 82400,
       "metadata": {
         "agents": [
           "amp",
           "antigravity",
+          "atomcode",
           "claude",
           "cline",
           "codebuff",
@@ -76,12 +77,12 @@ exit: 0
         },
         {
           "cacheCreationTokens": 2800,
-          "cacheReadTokens": 35900,
-          "cost": 2.8479880000000004,
-          "inputTokens": 13121,
+          "cacheReadTokens": 39900,
+          "cost": 2.856688,
+          "inputTokens": 14121,
           "missingPricing": true,
           "modelName": "claude-sonnet-4-20250514",
-          "outputTokens": 3305,
+          "outputTokens": 3605,
           "storedCost": 2.8
         },
         {
@@ -125,10 +126,10 @@ exit: 0
           "cacheCreationTokens": 0,
           "cacheReadTokens": 0,
           "cost": 0.1,
-          "inputTokens": 573,
+          "inputTokens": 1973,
           "missingPricing": true,
           "modelName": "unknown",
-          "outputTokens": 96,
+          "outputTokens": 246,
           "storedCost": 0.1
         },
         {
@@ -409,20 +410,21 @@ exit: 0
         "qwen3-coder-plus",
         "unknown"
       ],
-      "outputTokens": 15244,
+      "outputTokens": 15694,
       "period": "2025-12",
-      "totalCost": 9.750657760000001,
-      "totalTokens": 223294
+      "totalCost": 9.75935776,
+      "totalTokens": 230144
     },
     {
       "agent": "all",
       "cacheCreationTokens": 10491,
-      "cacheReadTokens": 1186194,
-      "inputTokens": 1181096,
+      "cacheReadTokens": 1187694,
+      "inputTokens": 1185896,
       "metadata": {
         "agents": [
           "amp",
           "antigravity",
+          "atomcode",
           "claude",
           "cline",
           "codebuff",
@@ -561,12 +563,12 @@ exit: 0
         },
         {
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 0,
+          "cacheReadTokens": 1500,
           "cost": 0.41999999999999993,
-          "inputTokens": 505,
+          "inputTokens": 4105,
           "missingPricing": true,
           "modelName": "unknown",
-          "outputTokens": 95,
+          "outputTokens": 745,
           "storedCost": 0.41999999999999993
         },
         {
@@ -742,10 +744,10 @@ exit: 0
         {
           "cacheCreationTokens": 1500,
           "cacheReadTokens": 24000,
-          "cost": 0.0032973,
-          "inputTokens": 4100,
+          "cost": 0.0037932,
+          "inputTokens": 5000,
           "modelName": "deepseek-v4-pro",
-          "outputTokens": 890
+          "outputTokens": 1010
         },
         {
           "cacheCreationTokens": 50,
@@ -945,6 +947,15 @@ exit: 0
         },
         {
           "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "missingPricing": true,
+          "modelName": "atomcode-mystery-1",
+          "outputTokens": 70
+        },
+        {
+          "cacheCreationTokens": 0,
           "cacheReadTokens": 800,
           "cost": 0.0,
           "inputTokens": 300,
@@ -1119,6 +1130,7 @@ exit: 0
         "anthropic/claude-sonnet-4",
         "anthropic/claude-sonnet-4.5",
         "antigravity-mystery-1",
+        "atomcode-mystery-1",
         "claude-haiku-4-5-20251001",
         "claude-haiku-4.5",
         "claude-opus-4-20250514",
@@ -1176,10 +1188,10 @@ exit: 0
         "unknown",
         "zcode-mystery-1"
       ],
-      "outputTokens": 38641,
+      "outputTokens": 39481,
       "period": "2026-01",
-      "totalCost": 18.236879114999997,
-      "totalTokens": 2425226
+      "totalCost": 18.237375014999998,
+      "totalTokens": 2432366
     },
     {
       "agent": "all",
@@ -1212,11 +1224,11 @@ exit: 0
   ],
   "totals": {
     "cacheCreationTokens": 17765,
-    "cacheReadTokens": 1308300,
-    "inputTokens": 1262107,
-    "outputTokens": 54392,
-    "totalCost": 27.990890625,
-    "totalTokens": 2652038,
+    "cacheReadTokens": 1313800,
+    "inputTokens": 1269307,
+    "outputTokens": 55682,
+    "totalCost": 28.000086525,
+    "totalTokens": 2666028,
     "unpricedModels": [
       "GLM-5.3",
       "[openclaw] openclaw-mystery-1",
@@ -1226,6 +1238,7 @@ exit: 0
       "amp-mystery-1",
       "antigravity-model-77",
       "antigravity-mystery-1",
+      "atomcode-mystery-1",
       "claude-sonnet-4-20250514",
       "cline-mystery-1",
       "codebuff-mystery-1",

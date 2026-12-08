@@ -1,0 +1,59 @@
+---
+source: crates/ccusage-adapter-all/src/tests/fixtures.rs
+expression: "report_json_with_agents(&result.rows, kind, false)"
+---
+{
+  "monthly": [
+    {
+      "agent": "all",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 1300,
+      "inputTokens": 2900,
+      "metadata": {
+        "agents": [
+          "atomcode"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 500,
+          "cost": 0.0,
+          "inputTokens": 2500,
+          "missingPricing": true,
+          "modelName": "unknown",
+          "outputTokens": 300
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 800,
+          "cost": 0.0,
+          "inputTokens": 400,
+          "missingPricing": true,
+          "modelName": "glm5.3-flash-pro",
+          "outputTokens": 300
+        }
+      ],
+      "modelsUsed": [
+        "glm5.3-flash-pro",
+        "unknown"
+      ],
+      "outputTokens": 600,
+      "period": "2026-07",
+      "totalCost": 0,
+      "totalTokens": 4800
+    }
+  ],
+  "totals": {
+    "cacheCreationTokens": 0,
+    "cacheReadTokens": 1300,
+    "inputTokens": 2900,
+    "outputTokens": 600,
+    "totalCost": 0,
+    "totalTokens": 4800,
+    "unpricedModels": [
+      "glm5.3-flash-pro",
+      "unknown"
+    ]
+  }
+}

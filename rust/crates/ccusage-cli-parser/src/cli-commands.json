@@ -210,6 +210,10 @@
 			{
 				"name": "dsh",
 				"description": "Show DeepSeek Harness usage commands"
+			},
+			{
+				"name": "atomcode",
+				"description": "Show AtomCode usage commands"
 			}
 		]
 	},
@@ -1047,6 +1051,43 @@
 			"path": ["dsh", "session"],
 			"description": "Show DeepSeek Harness usage grouped by session",
 			"usage": "ccusage dsh session <OPTIONS>",
+			"options": "agent_session_options"
+		},
+		{
+			"path": ["atomcode"],
+			"description": "Usage reports for AtomCode.",
+			"usage": "ccusage atomcode <COMMANDS>",
+			"commands": [
+				{
+					"name": "daily",
+					"description": "Show AtomCode usage grouped by date"
+				},
+				{
+					"name": "monthly",
+					"description": "Show AtomCode usage grouped by month"
+				},
+				{
+					"name": "session",
+					"description": "Show AtomCode usage grouped by session"
+				}
+			]
+		},
+		{
+			"path": ["atomcode", "daily"],
+			"description": "Show AtomCode usage grouped by date",
+			"usage": "ccusage atomcode daily <OPTIONS>",
+			"options": "agent_period_options"
+		},
+		{
+			"path": ["atomcode", "monthly"],
+			"description": "Show AtomCode usage grouped by month",
+			"usage": "ccusage atomcode monthly <OPTIONS>",
+			"options": "agent_period_options"
+		},
+		{
+			"path": ["atomcode", "session"],
+			"description": "Show AtomCode usage grouped by session",
+			"usage": "ccusage atomcode session <OPTIONS>",
 			"options": "agent_session_options"
 		}
 	]

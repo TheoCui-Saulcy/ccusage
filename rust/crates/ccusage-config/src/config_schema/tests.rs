@@ -252,6 +252,7 @@ fn generated_schema_keeps_legacy_root_definition_shape() {
         &[
             "$schema",
             "amp",
+            "atomcode",
             "claude",
             "cline",
             "codebuff",

@@ -223,6 +223,7 @@ agents! {
     ZCode => "zcode", "ZCode", &[];
     Cline => "cline", "Cline", &[];
     Dsh => "dsh", "DeepSeek Harness", &[];
+    Atomcode => "atomcode", "AtomCode", &[];
 }
 
 impl AgentId {

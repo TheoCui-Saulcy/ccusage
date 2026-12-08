@@ -6,6 +6,7 @@ fn root_help_lists_agent_namespaces_without_nested_commands() {
     let agents = [
         "claude", "codex", "opencode", "amp", "droid", "codebuff", "hermes", "pi", "goose", "kilo",
         "copilot", "gemini", "kimi", "qwen", "openclaw", "grok", "zcode", "cline", "dsh",
+        "atomcode",
     ];
 
     for agent in agents {

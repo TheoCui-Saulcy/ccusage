@@ -706,3 +706,48 @@ fn dsh_fixture_reports_all_kinds_through_unified_json_and_tables() {
         }
     })
 }
+
+#[test]
+fn atomcode_fixture_reports_all_kinds_through_unified_json_and_tables() {
+    ccusage_test_support::install_pricing_snapshots();
+    let fixture = fs_fixture!({
+        "atomcode/sessions/0319fdd5baf8bac3/s1.events": include_str!(
+            "../../../../adapters/atomcode/tests/fixtures/journal.events"
+        ),
+        "atomcode/sessions/00135f1bab623c05/s9.jsonl": include_str!(
+            "../../../../adapters/atomcode/tests/fixtures/transcript.jsonl"
+        ),
+    });
+    isolated_agent_env(
+        &fixture,
+        "ATOMCODE_HOME",
+        fixture.path("atomcode").into_os_string(),
+    )
+    .run(|| {
+        let shared = fixture_shared("20260701", "20260801");
+
+        for kind in [
+            AgentReportKind::Daily,
+            AgentReportKind::Weekly,
+            AgentReportKind::Monthly,
+            AgentReportKind::Session,
+        ] {
+            let result = load_rows(kind, &shared, &NO_SOURCES, WeekDay::Monday).unwrap();
+
+            assert_eq!(result.detected_agents, ["atomcode"]);
+            insta::assert_json_snapshot!(
+                format!("atomcode_fixture_{kind:?}_unified_json").to_lowercase(),
+                report_json_with_agents(&result.rows, kind, false)
+            );
+            insta::assert_snapshot!(
+                format!("atomcode_fixture_{kind:?}_unified_table").to_lowercase(),
+                serde_json::to_string_pretty(&table_snapshot(
+                    &result.rows,
+                    kind,
+                    &result.detected_agents,
+                ))
+                .unwrap()
+            );
+        }
+    })
+}

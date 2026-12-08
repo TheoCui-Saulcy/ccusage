@@ -1323,6 +1323,38 @@ exit: 0
       "totalTokens": 5599
     },
     {
+      "agent": "atomcode",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 4000,
+      "inputTokens": 1900,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 4000,
+          "cost": 0.008700000000000001,
+          "inputTokens": 1000,
+          "modelName": "claude-sonnet-4-20250514",
+          "outputTokens": 300
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0004959000000000001,
+          "inputTokens": 900,
+          "modelName": "deepseek-v4-pro",
+          "outputTokens": 120
+        }
+      ],
+      "modelsUsed": [
+        "claude-sonnet-4-20250514",
+        "deepseek-v4-pro"
+      ],
+      "outputTokens": 420,
+      "period": "1767193000000-1001",
+      "totalCost": 0.009195900000000002,
+      "totalTokens": 6320
+    },
+    {
       "agent": "amp",
       "cacheCreationTokens": 200,
       "cacheReadTokens": 10000,
@@ -2894,6 +2926,30 @@ exit: 0
       "totalTokens": 17
     },
     {
+      "agent": "atomcode",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 1500,
+      "inputTokens": 3600,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1500,
+          "cost": 0.0,
+          "inputTokens": 3600,
+          "missingPricing": true,
+          "modelName": "unknown",
+          "outputTokens": 650
+        }
+      ],
+      "modelsUsed": [
+        "unknown"
+      ],
+      "outputTokens": 650,
+      "period": "1767224900000-1002",
+      "totalCost": 0,
+      "totalTokens": 5750
+    },
+    {
       "agent": "droid",
       "cacheCreationTokens": 0,
       "cacheReadTokens": 0,
@@ -3120,11 +3176,11 @@ exit: 0
   ],
   "totals": {
     "cacheCreationTokens": 9001,
-    "cacheReadTokens": 568414,
-    "inputTokens": 871119,
-    "outputTokens": 31213,
-    "totalCost": 15.016174800000002,
-    "totalTokens": 1485779,
+    "cacheReadTokens": 573914,
+    "inputTokens": 876619,
+    "outputTokens": 32283,
+    "totalCost": 15.0253707,
+    "totalTokens": 1497849,
     "unpricedModels": [
       "GLM-5.3",
       "[openclaw] openclaw-mystery-1",

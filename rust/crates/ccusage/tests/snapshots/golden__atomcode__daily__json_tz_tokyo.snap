@@ -1,0 +1,124 @@
+---
+source: crates/ccusage/tests/golden/mod.rs
+description: COLUMNS=200 ccusage atomcode daily --offline --json --timezone Asia/Tokyo
+---
+exit: 0
+--- stdout ---
+{
+  "daily": [
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 0,
+      "date": "2025-12-28",
+      "inputTokens": 1400,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 1400,
+          "missingPricing": true,
+          "modelName": "unknown",
+          "outputTokens": 150
+        }
+      ],
+      "modelsUsed": [
+        "unknown"
+      ],
+      "outputTokens": 150,
+      "totalCost": 0.0,
+      "totalTokens": 1550
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 4000,
+      "date": "2025-12-31",
+      "inputTokens": 1000,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 4000,
+          "cost": 0.008700000000000001,
+          "inputTokens": 1000,
+          "modelName": "claude-sonnet-4-20250514",
+          "outputTokens": 300
+        }
+      ],
+      "modelsUsed": [
+        "claude-sonnet-4-20250514"
+      ],
+      "outputTokens": 300,
+      "totalCost": 0.008700000000000001,
+      "totalTokens": 5300
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 1500,
+      "date": "2026-01-01",
+      "inputTokens": 4500,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0004959000000000001,
+          "inputTokens": 900,
+          "modelName": "deepseek-v4-pro",
+          "outputTokens": 120
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1500,
+          "cost": 0.0,
+          "inputTokens": 3600,
+          "missingPricing": true,
+          "modelName": "unknown",
+          "outputTokens": 650
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4-pro",
+        "unknown"
+      ],
+      "outputTokens": 770,
+      "totalCost": 0.0004959000000000001,
+      "totalTokens": 6770
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 0,
+      "date": "2026-01-02",
+      "inputTokens": 300,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "missingPricing": true,
+          "modelName": "atomcode-mystery-1",
+          "outputTokens": 70
+        }
+      ],
+      "modelsUsed": [
+        "atomcode-mystery-1"
+      ],
+      "outputTokens": 70,
+      "totalCost": 0.0,
+      "totalTokens": 370
+    }
+  ],
+  "totals": {
+    "cacheCreationTokens": 0,
+    "cacheReadTokens": 5500,
+    "inputTokens": 7200,
+    "outputTokens": 1290,
+    "totalCost": 0.009195900000000002,
+    "totalTokens": 13990,
+    "unpricedModels": [
+      "atomcode-mystery-1",
+      "unknown"
+    ]
+  }
+}
+
+--- stderr ---

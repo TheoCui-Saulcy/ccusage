@@ -1,0 +1,22 @@
+---
+source: crates/ccusage/tests/golden/mod.rs
+description: COLUMNS=200 ccusage atomcode weekly --offline
+---
+exit: 0
+--- stdout ---
+┌────────────┬──────────────────────┬───────────┬───────────┬───────────────┬─────────────┬───────────────┬─────────────┐
+│ Week       │ Models               │     Input │    Output │  Cache Create │  Cache Read │  Total Tokens │  Cost (USD) │
+├────────────┼──────────────────────┼───────────┼───────────┼───────────────┼─────────────┼───────────────┼─────────────┤
+│ 2025-12-22 │ - unknown            │     1,400 │       150 │             0 │           0 │         1,550 │       $0.00 │
+├────────────┼──────────────────────┼───────────┼───────────┼───────────────┼─────────────┼───────────────┼─────────────┤
+│ 2025-12-29 │ - atomcode-mystery-1 │     5,800 │     1,140 │             0 │       5,500 │        12,440 │       $0.01 │
+│            │ - deepseek-v4-pro    │           │           │               │             │               │             │
+│            │ - sonnet-4           │           │           │               │             │               │             │
+│            │ - unknown            │           │           │               │             │               │             │
+├────────────┼──────────────────────┼───────────┼───────────┼───────────────┼─────────────┼───────────────┼─────────────┤
+│ Total      │                      │     7,200 │     1,290 │             0 │       5,500 │        13,990 │       $0.01 │
+└────────────┴──────────────────────┴───────────┴───────────┴───────────────┴─────────────┴───────────────┴─────────────┘
+
+--- stderr ---
+WARN  Missing embedded pricing for atomcode-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.
+WARN  Missing embedded pricing for unknown; cost excludes this model. Run without --offline or update ccusage after pricing is added.

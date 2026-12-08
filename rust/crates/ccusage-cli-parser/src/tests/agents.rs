@@ -339,6 +339,24 @@ fn parses_dsh_standard_reports() {
 }
 
 #[test]
+fn parses_atomcode_standard_reports() {
+    for (report, kind) in [
+        ("daily", AgentReportKind::Daily),
+        ("weekly", AgentReportKind::Weekly),
+        ("monthly", AgentReportKind::Monthly),
+        ("session", AgentReportKind::Session),
+    ] {
+        let cli = parse(&["ccusage", "atomcode", report, "--json"]);
+        let Command::Agent(StandardAgent::Atomcode, AgentCommand::Report(args)) = cli else {
+            panic!("expected atomcode {report} command");
+        };
+
+        assert_eq!(args.kind, kind);
+        assert!(args.shared.json);
+    }
+}
+
+#[test]
 fn parses_amp_session_options() {
     let cli = parse(&["ccusage", "amp", "session", "--json"]);
     let Command::Agent(StandardAgent::Amp, AgentCommand::Report(args)) = cli else {

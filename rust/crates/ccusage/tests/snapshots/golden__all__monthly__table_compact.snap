@@ -11,7 +11,7 @@ exit: 0
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │          │ - ZCode              │ - gpt-5                   │         11 │         7 │       $0.00 │
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
-│ 2025-12  │ All                  │                           │    129,543 │    30,114 │      $21.17 │
+│ 2025-12  │ All                  │                           │    136,343 │    31,284 │      $21.18 │
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │          │ - Amp                │ - gpt-5                   │      3,400 │       950 │       $0.02 │
 │          │                      │ - haiku-4-5               │            │           │             │
@@ -23,6 +23,10 @@ exit: 0
 │          │                      │ - gpt-5                   │            │           │             │
 │          │                      │ - haiku-4-5               │            │           │             │
 │          │                      │ - sonnet-4                │            │           │             │
+├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
+│          │ - AtomCode           │ - deepseek-v4-pro         │      6,800 │     1,170 │       $0.01 │
+│          │                      │ - sonnet-4                │            │           │             │
+│          │                      │ - unknown                 │            │           │             │
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │          │ - Claude             │ - haiku-4-5               │      8,550 │     2,495 │       $0.36 │
 │          │                      │ - opus-4                  │            │           │             │
@@ -125,7 +129,7 @@ exit: 0
 │          │                      │ - opus-4                  │            │           │             │
 │          │                      │ - sonnet-4                │            │           │             │
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
-│ 2026-01  │ All                  │                           │  1,131,553 │    23,771 │       $6.82 │
+│ 2026-01  │ All                  │                           │  1,131,953 │    23,891 │       $6.82 │
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │          │ - Amp                │ - amp-mystery-1           │      1,700 │       470 │       $0.00 │
 │          │                      │ - gpt-5                   │            │           │             │
@@ -138,6 +142,9 @@ exit: 0
 │          │                      │ - haiku-4-5               │            │           │             │
 │          │                      │ - model_placeholder_m499  │            │           │             │
 │          │                      │ - sonnet-4                │            │           │             │
+├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
+│          │ - AtomCode           │ - atomcode-mystery-1      │        400 │       120 │       $0.00 │
+│          │                      │ - unknown                 │            │           │             │
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │          │ - Claude             │ - mystery-model-9000      │      4,757 │     1,674 │       $0.60 │
 │          │                      │ - opus-4                  │            │           │             │
@@ -257,7 +264,7 @@ exit: 0
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │          │ - Kimi               │ - kimi-for-coding         │      1,000 │       500 │       $0.00 │
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
-│ Total    │                      │                           │  1,262,107 │    54,392 │      $27.99 │
+│ Total    │                      │                           │  1,269,307 │    55,682 │      $28.00 │
 └──────────┴──────────────────────┴───────────────────────────┴────────────┴───────────┴─────────────┘
 
 --- stderr ---
@@ -269,6 +276,7 @@ WARN  Missing embedded pricing for [pi] pi-mystery-2; cost excludes this model. 
 WARN  Missing embedded pricing for amp-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for antigravity-model-77; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for antigravity-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.
+WARN  Missing embedded pricing for atomcode-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for claude-sonnet-4-20250514; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for cline-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for codebuff-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.

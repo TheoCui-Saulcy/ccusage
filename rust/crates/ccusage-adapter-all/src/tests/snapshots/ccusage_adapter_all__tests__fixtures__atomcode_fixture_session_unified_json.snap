@@ -1,0 +1,68 @@
+---
+source: crates/ccusage-adapter-all/src/tests/fixtures.rs
+expression: "report_json_with_agents(&result.rows, kind, false)"
+---
+{
+  "session": [
+    {
+      "agent": "atomcode",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 800,
+      "inputTokens": 400,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 800,
+          "cost": 0.0,
+          "inputTokens": 400,
+          "missingPricing": true,
+          "modelName": "glm5.3-flash-pro",
+          "outputTokens": 300
+        }
+      ],
+      "modelsUsed": [
+        "glm5.3-flash-pro"
+      ],
+      "outputTokens": 300,
+      "period": "sid-journal",
+      "totalCost": 0,
+      "totalTokens": 1500
+    },
+    {
+      "agent": "atomcode",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 500,
+      "inputTokens": 2500,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 500,
+          "cost": 0.0,
+          "inputTokens": 2500,
+          "missingPricing": true,
+          "modelName": "unknown",
+          "outputTokens": 300
+        }
+      ],
+      "modelsUsed": [
+        "unknown"
+      ],
+      "outputTokens": 300,
+      "period": "sid-transcript",
+      "totalCost": 0,
+      "totalTokens": 3300
+    }
+  ],
+  "totals": {
+    "cacheCreationTokens": 0,
+    "cacheReadTokens": 1300,
+    "inputTokens": 2900,
+    "outputTokens": 600,
+    "totalCost": 0,
+    "totalTokens": 4800,
+    "unpricedModels": [
+      "glm5.3-flash-pro",
+      "unknown"
+    ]
+  }
+}

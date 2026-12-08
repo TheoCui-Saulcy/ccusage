@@ -38,11 +38,12 @@ exit: 0
       "agent": "all",
       "cacheCreationTokens": 1224,
       "cacheReadTokens": 1063,
-      "inputTokens": 7473,
+      "inputTokens": 8873,
       "metadata": {
         "agents": [
           "amp",
           "antigravity",
+          "atomcode",
           "claude",
           "cline",
           "codebuff",
@@ -141,10 +142,10 @@ exit: 0
           "cacheCreationTokens": 0,
           "cacheReadTokens": 0,
           "cost": 0.0,
-          "inputTokens": 500,
+          "inputTokens": 1900,
           "missingPricing": true,
           "modelName": "unknown",
-          "outputTokens": 81
+          "outputTokens": 231
         },
         {
           "cacheCreationTokens": 0,
@@ -189,10 +190,10 @@ exit: 0
         "kimi-k2-thinking",
         "unknown"
       ],
-      "outputTokens": 1640,
+      "outputTokens": 1790,
       "period": "2025-12-27",
       "totalCost": 0.048755000000000014,
-      "totalTokens": 11430
+      "totalTokens": 12980
     },
     {
       "agent": "all",
@@ -470,12 +471,13 @@ exit: 0
     {
       "agent": "all",
       "cacheCreationTokens": 6111,
-      "cacheReadTokens": 186066,
-      "inputTokens": 65234,
+      "cacheReadTokens": 191566,
+      "inputTokens": 70634,
       "metadata": {
         "agents": [
           "amp",
           "antigravity",
+          "atomcode",
           "claude",
           "cline",
           "codebuff",
@@ -507,12 +509,12 @@ exit: 0
         },
         {
           "cacheCreationTokens": 1500,
-          "cacheReadTokens": 33060,
-          "cost": 0.09252300000000001,
-          "inputTokens": 9160,
+          "cacheReadTokens": 37060,
+          "cost": 0.10122300000000001,
+          "inputTokens": 10160,
           "missingPricing": true,
           "modelName": "claude-sonnet-4-20250514",
-          "outputTokens": 3430
+          "outputTokens": 3730
         },
         {
           "cacheCreationTokens": 0,
@@ -652,6 +654,14 @@ exit: 0
           "outputTokens": 650
         },
         {
+          "cacheCreationTokens": 1200,
+          "cacheReadTokens": 24000,
+          "cost": 0.00299106,
+          "inputTokens": 3750,
+          "modelName": "deepseek-v4-pro",
+          "outputTokens": 863
+        },
+        {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 1500,
           "cost": 0.0028,
@@ -666,14 +676,6 @@ exit: 0
           "inputTokens": 940,
           "modelName": "gemini-3.5-flash-high",
           "outputTokens": 120
-        },
-        {
-          "cacheCreationTokens": 1200,
-          "cacheReadTokens": 24000,
-          "cost": 0.0024951599999999997,
-          "inputTokens": 2850,
-          "modelName": "deepseek-v4-pro",
-          "outputTokens": 743
         },
         {
           "cacheCreationTokens": 0,
@@ -749,12 +751,12 @@ exit: 0
         },
         {
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 0,
+          "cacheReadTokens": 1500,
           "cost": 0.0,
-          "inputTokens": 40,
+          "inputTokens": 3540,
           "missingPricing": true,
           "modelName": "unknown",
-          "outputTokens": 4
+          "outputTokens": 604
         },
         {
           "cacheCreationTokens": 0,
@@ -865,20 +867,21 @@ exit: 0
         "qwen3-coder-plus",
         "unknown"
       ],
-      "outputTokens": 18184,
+      "outputTokens": 19204,
       "period": "2025-12-31",
-      "totalCost": 0.5635351850000001,
-      "totalTokens": 277798
+      "totalCost": 0.5727310850000001,
+      "totalTokens": 289718
     },
     {
       "agent": "all",
       "cacheCreationTokens": 2890,
       "cacheReadTokens": 482428,
-      "inputTokens": 1004815,
+      "inputTokens": 1004915,
       "metadata": {
         "agents": [
           "amp",
           "antigravity",
+          "atomcode",
           "claude",
           "cline",
           "codebuff",
@@ -1193,6 +1196,15 @@ exit: 0
         },
         {
           "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 535,
+          "missingPricing": true,
+          "modelName": "unknown",
+          "outputTokens": 115
+        },
+        {
+          "cacheCreationTokens": 0,
           "cacheReadTokens": 800,
           "cost": 0.0,
           "inputTokens": 300,
@@ -1226,15 +1238,6 @@ exit: 0
           "missingPricing": true,
           "modelName": "codex-mystery-1",
           "outputTokens": 30
-        },
-        {
-          "cacheCreationTokens": 0,
-          "cacheReadTokens": 0,
-          "cost": 0.0,
-          "inputTokens": 435,
-          "missingPricing": true,
-          "modelName": "unknown",
-          "outputTokens": 65
         },
         {
           "cacheCreationTokens": 0,
@@ -1414,20 +1417,21 @@ exit: 0
         "unknown",
         "zcode-mystery-1"
       ],
-      "outputTokens": 14793,
+      "outputTokens": 14843,
       "period": "2026-01-01",
       "totalCost": 2.304979815,
-      "totalTokens": 1508705
+      "totalTokens": 1508855
     },
     {
       "agent": "all",
       "cacheCreationTokens": 1650,
       "cacheReadTokens": 528580,
-      "inputTokens": 126738,
+      "inputTokens": 127038,
       "metadata": {
         "agents": [
           "amp",
           "antigravity",
+          "atomcode",
           "claude",
           "cline",
           "codebuff",
@@ -1676,6 +1680,15 @@ exit: 0
           "outputTokens": 15
         },
         {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "missingPricing": true,
+          "modelName": "atomcode-mystery-1",
+          "outputTokens": 70
+        },
+        {
           "cacheCreationTokens": 50,
           "cacheReadTokens": 6000,
           "cost": 0.0,
@@ -1730,6 +1743,7 @@ exit: 0
         "amp-mystery-1",
         "anthropic/claude-sonnet-4",
         "anthropic/claude-sonnet-4.5",
+        "atomcode-mystery-1",
         "claude-haiku-4-5-20251001",
         "claude-haiku-4.5",
         "claude-opus-4-20250514",
@@ -1755,10 +1769,10 @@ exit: 0
         "openai/gpt-5",
         "unknown"
       ],
-      "outputTokens": 8978,
+      "outputTokens": 9048,
       "period": "2026-01-02",
       "totalCost": 0.8687884499999999,
-      "totalTokens": 668978
+      "totalTokens": 669348
     },
     {
       "agent": "all",
@@ -1791,11 +1805,11 @@ exit: 0
   ],
   "totals": {
     "cacheCreationTokens": 17725,
-    "cacheReadTokens": 1308270,
-    "inputTokens": 1261097,
-    "outputTokens": 54272,
-    "totalCost": 4.203639624999999,
-    "totalTokens": 2650838,
+    "cacheReadTokens": 1313770,
+    "inputTokens": 1268297,
+    "outputTokens": 55562,
+    "totalCost": 4.212835525,
+    "totalTokens": 2664828,
     "unpricedModels": [
       "GLM-5.3",
       "[openclaw] openclaw-mystery-1",
@@ -1805,6 +1819,7 @@ exit: 0
       "amp-mystery-1",
       "antigravity-model-77",
       "antigravity-mystery-1",
+      "atomcode-mystery-1",
       "claude-sonnet-4-20250514",
       "cline-mystery-1",
       "codebuff-mystery-1",

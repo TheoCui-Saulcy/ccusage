@@ -34,6 +34,7 @@ COMMANDS:
   zcode                      Show ZCode usage commands
   cline                      Show Cline usage commands
   dsh                        Show DeepSeek Harness usage commands
+  atomcode                   Show AtomCode usage commands
 
 For more info, run any command with the `--help` flag:
   ccusage daily --help
@@ -63,6 +64,7 @@ For more info, run any command with the `--help` flag:
   ccusage zcode --help
   ccusage cline --help
   ccusage dsh --help
+  ccusage atomcode --help
 
 OPTIONS:
   -j, --json                           Output in JSON format (default: false)

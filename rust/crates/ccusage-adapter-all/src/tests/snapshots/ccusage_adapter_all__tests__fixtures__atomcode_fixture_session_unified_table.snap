@@ -1,0 +1,62 @@
+---
+source: crates/ccusage-adapter-all/src/tests/fixtures.rs
+expression: "serde_json::to_string_pretty(&table_snapshot(&result.rows, kind,\n&result.detected_agents,)).unwrap()"
+---
+{
+  "headers": [
+    "Session",
+    "Agent",
+    "Models",
+    "Input",
+    "Output",
+    "Cache Create",
+    "Cache Read",
+    "Total Tokens",
+    "Cost (USD)"
+  ],
+  "rows": [
+    {
+      "cells": [
+        "sid-journal",
+        "AtomCode",
+        "- glm5.3-flash-pro",
+        "400",
+        "300",
+        "0",
+        "800",
+        "1,500",
+        "$0.00"
+      ],
+      "kind": "row"
+    },
+    {
+      "cells": [
+        "sid-transcript",
+        "AtomCode",
+        "- unknown",
+        "2,500",
+        "300",
+        "0",
+        "500",
+        "3,300",
+        "$0.00"
+      ],
+      "kind": "row"
+    },
+    {
+      "cells": [
+        "Total",
+        "",
+        "",
+        "2,900",
+        "600",
+        "0",
+        "1,300",
+        "4,800",
+        "$0.00"
+      ],
+      "kind": "total"
+    }
+  ],
+  "title": "Coding (Agent) CLI Usage Report - Session\nDetected: AtomCode"
+}

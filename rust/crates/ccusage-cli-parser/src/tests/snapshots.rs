@@ -228,6 +228,10 @@ fn snapshots_representative_cli_parse_shapes() {
             "cli": cli_snapshot(parse(&["ccusage", "dsh", "weekly", "--json"])),
         }),
         json!({
+            "case": "atomcode weekly",
+            "cli": cli_snapshot(parse(&["ccusage", "atomcode", "weekly", "--json"])),
+        }),
+        json!({
             "case": "blocks active recent",
             "cli": cli_snapshot(parse(&[
                 "ccusage",
