@@ -54,6 +54,7 @@ ccusage kilo daily
 ccusage kimi daily
 ccusage qwen daily
 ccusage dsh daily
+ccusage atomcode daily
 ```
 
 ## Your First Report
@@ -103,6 +104,7 @@ Now that you have your first unified view, explore these features:
 6. **[Claude Code](/guide/claude/)** - Claude Code-specific setup and features
 7. **[Cline](/guide/cline/)** - Cline extension and CLI data locations
 8. **[DeepSeek Harness](/guide/dsh/)** - DeepSeek Harness session log locations
+9. **[AtomCode](/guide/atomcode/)** - AtomCode session log locations
 
 ## Common Use Cases
 
@@ -185,6 +187,7 @@ If ccusage shows no data, check:
    - Grok Build CLI: `${GROK_HOME:-~/.grok}`
    - ZCode: `${ZCODE_HOME:-~/.zcode}/cli/db/db.sqlite`
    - DeepSeek Harness: `${DSH_HOME:-~/.dsh}/sessions/`
+   - AtomCode: `${ATOMCODE_HOME:-~/.atomcode}/sessions/`
 
 ### Custom Data Directory
 
@@ -211,9 +214,10 @@ export COPILOT_OTEL_FILE_EXPORTER_PATH="/path/to/copilot-otel.jsonl"
 export GROK_HOME="/path/to/grok-home"
 export ZCODE_HOME="/path/to/zcode-home"
 export DSH_HOME="/path/to/dsh-home"
+export ATOMCODE_HOME="/path/to/atomcode-home"
 ```
 
-Directory variables can contain comma-separated directories, except `COPILOT_HOME` and `GROK_HOME`, which take a single root. `COPILOT_OTEL_FILE_EXPORTER_PATH` points to one JSONL file, and `ZCODE_HOME` and `DSH_HOME` support multiple roots and deduplicate them:
+Directory variables can contain comma-separated directories, except `COPILOT_HOME`, `GROK_HOME`, and `ATOMCODE_HOME`, which take a single root. `COPILOT_OTEL_FILE_EXPORTER_PATH` points to one JSONL file, and `ZCODE_HOME` and `DSH_HOME` support multiple roots and deduplicate them:
 
 ```bash
 export CODEX_HOME="/path/to/codex,/archive/codex,/path/to/codex-exec-jsonl"

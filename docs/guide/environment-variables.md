@@ -4,7 +4,7 @@ ccusage reads environment variables for where each data source stores its logs, 
 
 ## Agent Data Directories
 
-ccusage detects supported data source files from conventional locations by default. Set these variables when your data lives somewhere else. Directory variables can be one directory or a comma-separated list of directories; `COPILOT_HOME`, `GROK_HOME`, and `GOOSE_PATH_ROOT` accept a single root, while `COPILOT_OTEL_FILE_EXPORTER_PATH` points at one explicit JSONL export file:
+ccusage detects supported data source files from conventional locations by default. Set these variables when your data lives somewhere else. Directory variables can be one directory or a comma-separated list of directories; `COPILOT_HOME`, `GROK_HOME`, `GOOSE_PATH_ROOT`, and `ATOMCODE_HOME` accept a single root, while `COPILOT_OTEL_FILE_EXPORTER_PATH` points at one explicit JSONL export file:
 
 | Variable                          | Agent            | Default                                                  |
 | --------------------------------- | ---------------- | -------------------------------------------------------- |
@@ -29,6 +29,7 @@ ccusage detects supported data source files from conventional locations by defau
 | `GROK_HOME`                       | Grok Build CLI   | `~/.grok`                                                |
 | `ZCODE_HOME`                      | ZCode            | `~/.zcode`                                               |
 | `DSH_HOME`                        | DeepSeek Harness | `~/.dsh`                                                 |
+| `ATOMCODE_HOME`                   | AtomCode         | `~/.atomcode`                                            |
 
 Example:
 
@@ -53,6 +54,7 @@ export ANTIGRAVITY_DATA_DIR="/path/to/antigravity,/archive/antigravity"
 export GROK_HOME="/path/to/grok-home"
 export ZCODE_HOME="/path/to/zcode-home,/archive/zcode-home"
 export DSH_HOME="/path/to/dsh-home,/archive/dsh-home"
+export ATOMCODE_HOME="/path/to/atomcode-home"
 ccusage daily
 ```
 
@@ -161,7 +163,7 @@ The data directory variables replace a source's default locations; they do not i
 To see which environment variables are set:
 
 ```bash
-env | grep -E "CLAUDE|CODEX|OPENCODE|AMP|DROID|CODEBUFF|CLINE|HERMES|PI_AGENT|GOOSE|OPENCLAW|KILO|KIMI|QWEN|COPILOT|GEMINI|ANTIGRAVITY|GROK|ZCODE|DSH|LOG_LEVEL"
+env | grep -E "CLAUDE|CODEX|OPENCODE|AMP|DROID|CODEBUFF|CLINE|HERMES|PI_AGENT|GOOSE|OPENCLAW|KILO|KIMI|QWEN|COPILOT|GEMINI|ANTIGRAVITY|GROK|ZCODE|DSH|ATOMCODE|LOG_LEVEL"
 ```
 
 ## Related Documentation

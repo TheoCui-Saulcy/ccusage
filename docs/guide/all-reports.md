@@ -36,7 +36,7 @@ Every section uses the options resolved for the invoked command. For example, `c
 
 ## How Unified Views Work
 
-ccusage detects local usage files from Claude Code, Codex, OpenCode, Amp, Droid, Codebuff, Cline, Hermes Agent, pi-agent, Goose, OpenClaw, Kilo, Kimi, Qwen, GitHub Copilot CLI, Gemini CLI, Antigravity, Grok Build CLI, ZCode, and DeepSeek Harness. The same daily, weekly, monthly, and session views can run in two modes:
+ccusage detects local usage files from Claude Code, Codex, OpenCode, Amp, Droid, Codebuff, Cline, Hermes Agent, pi-agent, Goose, OpenClaw, Kilo, Kimi, Qwen, GitHub Copilot CLI, Gemini CLI, Antigravity, Grok Build CLI, ZCode, DeepSeek Harness, and AtomCode. The same daily, weekly, monthly, and session views can run in two modes:
 
 | Mode    | Command example        | What it shows                           |
 | ------- | ---------------------- | --------------------------------------- |
@@ -72,6 +72,7 @@ When one tool runs another, usage can be logged by both. OpenCode's Claude Agent
 | Grok Build CLI   | `grok`        | `ccusage grok daily`        |
 | ZCode            | `zcode`       | `ccusage zcode daily`       |
 | DeepSeek Harness | `dsh`         | `ccusage dsh daily`         |
+| AtomCode         | `atomcode`    | `ccusage atomcode daily`    |
 
 ## When to Focus a Source
 
@@ -95,6 +96,7 @@ ccusage gemini session --json
 ccusage grok daily --json
 ccusage zcode daily --json
 ccusage dsh session --json
+ccusage atomcode session --json
 ```
 
 ## Next Steps
